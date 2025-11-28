@@ -6,7 +6,7 @@ Features:
   Music playback with animation
   Easy-to-edit motion scripts
 
-Requirements
+Requirements:
   Microcontroller (Arduino / ESP32 / Raspberry Pi)
   9 Servos (may need servo driver)
   Audio module or onboard audio
